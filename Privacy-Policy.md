@@ -1,12 +1,12 @@
 # Privacy Policy
 
-*Last updated: February 05, 2025*
+*Last updated: April 08, 2025*
 
 This Privacy Policy describes what the app will do with the permissions, and how do your data will be used.
 
 ## User Data
 
-All user data will be save in the app's database, it will NEVER be shared with any third party. All data from the user exists only locally, unless the user chooses to export (backup) the data (.db file) and obtain a copy that can be moved at will.
+All user data will be save in the app's database, it will NEVER be shared with any third party. All data from the user exists only locally, unless the user chooses to export (backup) the data (.zip file) and obtain a copy that can be moved at will.
 
 Note: User data refers to all data stored in the `task-database` database. All information created by users while using the app (such as tasks) is user data as defined here.
 
