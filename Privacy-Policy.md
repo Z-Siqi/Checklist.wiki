@@ -17,14 +17,6 @@ Note: User data refers to all data stored in the `task-database` database (may i
 * `SCHEDULE_EXACT_ALARM` & `ACTION_REQUEST_SCHEDULE_EXACT_ALARM` - Used to ensure timely receipt of notifications (reminder). This permission is not necessary. If you mind, you can refuse authorization, but the reminder (Notification) you set may be delayed.
 * `RECEIVE_BOOT_COMPLETED`- Restore `SCHEDULE_EXACT_ALARM` notification after boot.
 * `WAKE_LOCK` - Used to ensure that notifications (reminders) are delivered on time as much as possible.
-* `QUERY_ALL_PACKAGES` - Used to create a 'task detail' of open an application (only used when display a list of apps that can be launch).
-
-
-### Detailed Instructions of High-risk or Sensitive Permission
-
-Since Google Play considers `QUERY_ALL_PACKAGES` as a [high-risk or sensitive permission](https://support.google.com/googleplay/android-developer/answer/10158779), this is a statement on how this permission is used: 
-
-* `QUERY_ALL_PACKAGES` permission is **only** used to display a list of apps that can be launch. This allow users to save selected app info that the user needs to access (open) in the future through the 'Tasks' card.
 
 ## Changes to this Privacy Policy
 
