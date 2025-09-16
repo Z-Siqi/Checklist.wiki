@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: April 08, 2025*
+*Last updated: September 16, 2025*
 
 This Privacy Policy describes what the app will do with the permissions, and how do your data will be used.
 
